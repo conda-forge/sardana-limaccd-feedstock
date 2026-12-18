@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sardana-limaccd
-  version: "1.0.3"
+  version: "1.0.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: a8aa4e891eea492a853ddab95c51027944e3f6e170cb6cebc4ad400260e2eba2
+  sha256: 5abc69b1bfdefa4f6da31cf24d0d39d24c1f9ab1f5765b8582d161de8c7eac82
 
 build:
   number: 0
